@@ -141,7 +141,6 @@ data_combine<-list(
   Q=Q
 )
 
-set.seed(20267)
 jags.m <- jags( model.file= "PLS3.txt", 
                 data=data_combine, 
                 inits=list(list(C=matrix(rnorm(3*Q,0,0.8),ncol=Q),

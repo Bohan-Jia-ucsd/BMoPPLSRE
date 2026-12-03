@@ -172,7 +172,7 @@ jags.m <- jags( model.file= "PLS4.txt",
                                 lambda=1,
                                 intercept=rep(0,4),
                                 gate_1=rnorm(3,0,0.01),
-                                gate_0=matrix(rep(6,0),ncol=3),
+                                gate_0=matrix(rep(0,6),ncol=3),
                                 tau_P=1,
                                 tau_S=1
                 )),
